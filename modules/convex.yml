@@ -18,3 +18,4 @@ maintainers:
 compatibility:
   nuxt: '>=4.6.0 <6.0.0'
   requires: {}
+mcp: https://nuxt-convex.onmax.me/mcp
